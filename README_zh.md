@@ -10,8 +10,8 @@
 </p>
 
 <p>
-  <a href="#论文与引用">
-    <img src="https://img.shields.io/badge/Paper-Coming%20soon-b31b1b?style=for-the-badge" alt="论文：即将发布">
+  <a href="https://aclanthology.org/2026.emnlp-main.739/">
+    <img src="https://img.shields.io/badge/Paper-ACL%20Anthology-b31b1b?style=for-the-badge" alt="论文：ACL Anthology">
   </a>
   <a href="#训练">
     <img src="https://img.shields.io/badge/Code-Training-181717?style=for-the-badge&logo=github" alt="训练代码">
@@ -19,8 +19,8 @@
   <a href="#surglite-bench">
     <img src="https://img.shields.io/badge/SurgLite--Bench-Coming%20soon-f9c74f?style=for-the-badge" alt="SurgLite-Bench：即将发布">
   </a>
-  <a href="#模型">
-    <img src="https://img.shields.io/badge/SurgMind--R1-Coming%20soon-2ea44f?style=for-the-badge&logo=huggingface" alt="SurgMind-R1 模型：即将发布">
+  <a href="https://huggingface.co/Luoboo0/SurgMind-R1">
+    <img src="https://img.shields.io/badge/SurgMind--R1-Released-2ea44f?style=for-the-badge&logo=huggingface" alt="SurgMind-R1 模型：已发布">
   </a>
 </p>
 
@@ -40,7 +40,8 @@
 3. **GRPO 强化学习**：结合任务感知的准确性奖励与回答格式奖励，巩固推理鲁棒性。
 
 本仓库提供基于 LLaMA-Factory 的**两阶段 SFT 脚本**和**一阶段 GRPO 代码**。
-**SurgLite-Bench 评测基准**与 **SurgMind-R1 模型权重**将在后续单独发布。
+**SurgMind-R1 模型权重**已在 [Hugging Face](https://huggingface.co/Luoboo0/SurgMind-R1) 发布。
+**SurgLite-Bench 评测基准**将在后续单独发布。
 
 ---
 
@@ -71,7 +72,8 @@
 
 ### 模型发布
 
-**Coming soon（即将发布）。** 最终合并模型、tokenizer、processor 和模型使用说明将一并发布，下载链接将在此补充。
+**已发布。** 完整模型权重、tokenizer、processor 和使用说明现已上线 Hugging Face：
+[Luoboo0/SurgMind-R1](https://huggingface.co/Luoboo0/SurgMind-R1)。
 
 ---
 
@@ -124,9 +126,35 @@ bash grpo/train.sh
 
 ## 论文与引用
 
-**论文：Coming soon（即将公开）。** 当前稿件尚未公开，公开后将在此补充论文链接和 BibTeX 引用信息。
+**论文：** [SurgMind-R1: Overcoming Reasoning Collapse in Surgical Vision-Language Models via Reinforcement Learning](https://aclanthology.org/2026.emnlp-main.739/)（EMNLP 2026）。
 
-如果你在研究中使用 SurgMind-R1、SurgLite-Bench 或本仓库的训练代码，请在论文公开后引用我们的文章。
+[ACL 官方页面](https://aclanthology.org/2026.emnlp-main.739/) · [论文 PDF](https://aclanthology.org/2026.emnlp-main.739.pdf) · [官方 BibTeX](https://aclanthology.org/2026.emnlp-main.739.bib)
+
+如果你在研究中使用 SurgMind-R1、SurgLite-Bench 或本仓库的训练代码，请引用：
+
+```bibtex
+@inproceedings{luo-etal-2026-surgmind,
+    title = "{S}urg{M}ind-{R}1: Overcoming Reasoning Collapse in Surgical Vision-Language Models via Reinforcement Learning",
+    author = "Luo, Yifan  and
+      Wang, Guoming  and
+      Xiao, Ling  and
+      Li, Juncheng  and
+      Tang, Siliang",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Junyi Jessy  and
+      Elliott, Desmond",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.739/",
+    doi = "10.18653/2026.emnlp-main.739",
+    pages = "17127--17143",
+    ISBN = "979-8-89176-459-0"
+}
+```
 
 ---
 

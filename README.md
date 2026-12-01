@@ -11,8 +11,8 @@
 
 
 <p>
-  <a href="#paper-and-citation">
-    <img src="https://img.shields.io/badge/Paper-Coming%20soon-b31b1b?style=for-the-badge" alt="Paper: Coming soon">
+  <a href="https://aclanthology.org/2026.emnlp-main.739/">
+    <img src="https://img.shields.io/badge/Paper-ACL%20Anthology-b31b1b?style=for-the-badge" alt="Paper: ACL Anthology">
   </a>
   <a href="#training">
     <img src="https://img.shields.io/badge/Code-Training-181717?style=for-the-badge&logo=github" alt="Training Code">
@@ -20,8 +20,8 @@
   <a href="#surglite-bench">
     <img src="https://img.shields.io/badge/SurgLite--Bench-Coming%20soon-f9c74f?style=for-the-badge" alt="SurgLite-Bench: Coming soon">
   </a>
-  <a href="#models">
-    <img src="https://img.shields.io/badge/SurgMind--R1-Coming%20soon-2ea44f?style=for-the-badge&logo=huggingface" alt="SurgMind-R1 Model: Coming soon">
+  <a href="https://huggingface.co/Luoboo0/SurgMind-R1">
+    <img src="https://img.shields.io/badge/SurgMind--R1-Released-2ea44f?style=for-the-badge&logo=huggingface" alt="SurgMind-R1 Model: Released">
   </a>
 </p>
 </div>
@@ -43,8 +43,9 @@ the model's ability to produce explicit reasoning paths.
    task-aware accuracy and response-format rewards.
 
 This repository provides **two-stage SFT scripts** based on LLaMA-Factory and
-**one-stage GRPO code**. The **SurgLite-Bench benchmark** and **SurgMind-R1 model
-weights** will be released separately.
+**one-stage GRPO code**. **SurgMind-R1 model weights** are now available on
+[Hugging Face](https://huggingface.co/Luoboo0/SurgMind-R1). The **SurgLite-Bench benchmark**
+will be released separately.
 
 ---
 
@@ -76,8 +77,8 @@ two-stage SFT followed by GRPO.
 
 ### Model Release
 
-**Coming soon.** The final merged model, tokenizer, processor, and model usage
-instructions will be released together. A model download link will be added here.
+**Released.** The full model weights, tokenizer, processor, and usage instructions
+are available on Hugging Face: [Luoboo0/SurgMind-R1](https://huggingface.co/Luoboo0/SurgMind-R1).
 
 ---
 
@@ -132,11 +133,36 @@ GPU count and output location.
 
 ## Paper and Citation
 
-**Paper: Coming soon.** Our manuscript is not yet publicly available.
-The paper link and BibTeX entry will be added once it is public.
+**Paper:** [SurgMind-R1: Overcoming Reasoning Collapse in Surgical Vision-Language Models via Reinforcement Learning](https://aclanthology.org/2026.emnlp-main.739/) (EMNLP 2026).
+
+[ACL Anthology](https://aclanthology.org/2026.emnlp-main.739/) · [PDF](https://aclanthology.org/2026.emnlp-main.739.pdf) · [Official BibTeX](https://aclanthology.org/2026.emnlp-main.739.bib)
 
 If you use SurgMind-R1, SurgLite-Bench, or this training code in your research,
-please cite our paper once it becomes publicly available.
+please cite our paper:
+
+```bibtex
+@inproceedings{luo-etal-2026-surgmind,
+    title = "{S}urg{M}ind-{R}1: Overcoming Reasoning Collapse in Surgical Vision-Language Models via Reinforcement Learning",
+    author = "Luo, Yifan  and
+      Wang, Guoming  and
+      Xiao, Ling  and
+      Li, Juncheng  and
+      Tang, Siliang",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Junyi Jessy  and
+      Elliott, Desmond",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.739/",
+    doi = "10.18653/2026.emnlp-main.739",
+    pages = "17127--17143",
+    ISBN = "979-8-89176-459-0"
+}
+```
 
 ---
 
